@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Full-Stack Form"
+  short_description: "Grill a full-stack form feature until UI composition, field contract, and save lifecycle are all explicit"
+policy:
+  allow_implicit_invocation: false
